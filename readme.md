@@ -1,4 +1,5 @@
 # Shopee Assistant V2 (SidePanel)
+<img width="1755" height="818" alt="image" src="https://github.com/user-attachments/assets/a50e2858-03ef-4085-a0d6-119bf55ab6f9" />
 
 > ⚠️ **แจ้งเตือน: โปรเจกต์นี้อยู่ระหว่างการพัฒนา (Under Development)**
 > ฟีเจอร์บางอย่างอาจมีการเปลี่ยนแปลงหรือปรับปรุงเพื่อประสิทธิภาพที่ดีขึ้น
@@ -43,3 +44,4 @@ Chrome Extension สำหรับช่วยดึงรูปภาพสิ
 
 ---
 *หมายเหตุ: พัฒนาขึ้นเพื่อเพิ่มความสะดวกในการทำงาน Shopee Affiliate และการสร้างเนื้อหาโฆษณา*
+
