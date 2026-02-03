@@ -1,0 +1,45 @@
+{
+    "manifest_version": 3,
+    "name": "Shopee Assistant V2 (SidePanel)",
+    "version": "2.4",
+    "permissions": [
+        "sidePanel",
+        "tabs",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://gemini.google.com/*",
+        "*://*.shopee.co.th/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://shopee.co.th/*",
+                "*://*.shopee.co.th/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://gemini.google.com/*"
+            ],
+            "js": [
+                "gemini.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_title": "Open Side Panel"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    }
+}
